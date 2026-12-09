@@ -1,0 +1,1 @@
+The Purpose of this site is to provide links to helpful services at Illinois Collage for students who are looking for health related information. The site uses Html, CSS, APIs, and bootstrap to provide a functional and easy way to navigate to necessary links with descriptions of the links, where they go and what they are for.
