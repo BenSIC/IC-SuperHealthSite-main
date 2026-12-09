@@ -4,44 +4,57 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Mental Health Resources</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
         <link rel="stylesheet" href="./css/Sytle.css" />
-        <script src="./js/search.js" defer></script>
     </head>
     <body>
-        <nav class="top-nav" aria-label="Primary navigation">
-            <a class="nav-brand" href="index.html">IC Super Health</a>
-            <div class="nav-links">
-                <a href="Page2.html" aria-current="page">Mental Health</a>
-                <a href="Page3.html">Physical Health</a>
-                <a href="Page4.html">Academic Health</a>
+        <nav class="navbar navbar-expand-lg top-nav" aria-label="Primary navigation">
+            <div class="container-fluid">
+                <a class="navbar-brand nav-brand" href="index.html">IC Super Health</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primary-navigation" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="primary-navigation">
+                    <ul class="navbar-nav ms-auto nav-links">
+                        <li class="nav-item"><a class="nav-link active" href="Page2.html" aria-current="page">Mental Health</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Page3.html">Physical Health</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Page4.html">Academic Health</a></li>
+                    </ul>
+                </div>
             </div>
         </nav>
-        <header>
+        <header class="container py-4">
             <h1>Mental Health Resources</h1>
         </header>
-        <main>
-            <section aria-labelledby="overview-heading">
-                <h2 id="overview-heading">On-campus support</h2>
-                <p>There are many resources available for mental health on campus, including:</p>
-                <ul>
+        <main class="container py-3">
+            <section class="card mb-4" aria-labelledby="overview-heading">
+                <div class="card-body">
+                    <h2 class="card-title" id="overview-heading">On-campus support</h2>
+                    <p>There are many resources available for mental health on campus, including:</p>
+                    <ul>
                     <li>Free counseling at Chesly Health and Wellness Center.Open 8 AM to 4 PM</li>
                     <li>NAMI on campus, which supports students with mental health issues. Hosts multiple differnt events during the semester. </li>
                     <li>BetterMynd, an online mental health platform</li>
                     <li>Academic coaching services for students seeking academic and personal support. Best to book before you really need it as coach schedual can fill up fast.</li>
-                </ul>
+                    </ul>
+                </div>
             </section>
-            <section aria-labelledby="links-heading">
-                <h2 id="links-heading">Mental health resource links</h2>
+            <section class="card mb-4" aria-labelledby="links-heading">
+                <div class="card-body">
+                <h2 class="card-title" id="links-heading">Mental health resource links</h2>
                 <label class="search-label" for="link-search">Search available links</label>
-                <input class="link-search" id="link-search" type="search" placeholder="Search mental health links" aria-describedby="search-status" />
+                <input class="form-control link-search mx-auto" id="link-search" type="search" placeholder="Search mental health links" aria-describedby="search-status" />
                 <p id="search-status" class="search-status" role="status" aria-live="polite">Showing all 4 links.</p>
                 <div class="button-group">
-                    <a class="button1" href="https://launcher.myapps.microsoft.com/api/signin/78d9089a-2e6e-4575-b828-fc2e7c32d9b1?tenantId=7272d0c4-dc8f-4007-9110-a380f5581ce8">Chesly Health and Wellness Center</a>
-                    <a class="button1" href="https://www.nami.org/Find-Support/Support-Groups">NAMI on Campus</a>
-                    <a class="button1" href="https://www.bettermynd.com/">BetterMynd</a>
-                    <a class="button1" href="https://connect2.ic.edu/ICS/IC_Life/Center_for_Academic_Excellence/Academic_Coaching.jnz">Academic Coaching Information from connect2</a>
+                    <a class="btn btn-outline-primary button1" href="https://launcher.myapps.microsoft.com/api/signin/78d9089a-2e6e-4575-b828-fc2e7c32d9b1?tenantId=7272d0c4-dc8f-4007-9110-a380f5581ce8">Chesly Health and Wellness Center</a>
+                    <a class="btn btn-outline-primary button1" href="https://www.nami.org/Find-Support/Support-Groups">NAMI on Campus</a>
+                    <a class="btn btn-outline-primary button1" href="https://www.bettermynd.com/">BetterMynd</a>
+                    <a class="btn btn-outline-primary button1" href="https://connect2.ic.edu/ICS/IC_Life/Center_for_Academic_Excellence/Academic_Coaching.jnz">Academic Coaching Information from connect2</a>
+                </div>
                 </div>
             </section>
         </main>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+        <script src="./js/search.js" defer></script>
     </body>
 </html>
