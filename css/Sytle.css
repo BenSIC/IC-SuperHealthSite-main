@@ -79,6 +79,43 @@ h2 {
     text-align: left;
 }
 
+.conditions-card {
+    text-align: center;
+}
+
+.conditions-location,
+.conditions-detail,
+.conditions-attribution {
+    color: #555;
+}
+
+.conditions-attribution {
+    margin: 1rem 0 0;
+    font-size: 0.875rem;
+}
+
+.conditions-attribution a {
+    color: #0000a8;
+}
+
+.conditions-label {
+    margin-bottom: 0.25rem;
+    color: #0000a8;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.conditions-value {
+    margin-bottom: 0.25rem;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    font-weight: 700;
+}
+
+.conditions-detail {
+    min-height: 1.6em;
+    margin-bottom: 0;
+}
+
 ul {
     width: fit-content;
     max-width: 100%;
