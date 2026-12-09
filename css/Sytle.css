@@ -15,6 +15,75 @@ header {
     padding: 1.5rem 1rem;
 }
 
+.top-nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 64px;
+    padding: 0.75rem clamp(1rem, 4vw, 3rem);
+    border-bottom: 1px solid #d8d8d8;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+}
+
+.nav-brand,
+.nav-links a {
+    color: #0000a8;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.nav-brand {
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: clamp(0.25rem, 2vw, 1.5rem);
+}
+
+.nav-links a {
+    padding: 0.45rem 0.65rem;
+    border-radius: 6px;
+}
+
+.nav-links a:hover,
+.nav-links a[aria-current="page"] {
+    background-color: #0000a8;
+    color: #fff;
+}
+
+.nav-links a:focus-visible,
+.nav-brand:focus-visible {
+    outline: 3px solid #000;
+    outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+    .top-nav {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 0.65rem 1rem;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: flex-start;
+        gap: 0.25rem;
+        overflow-x: auto;
+    }
+
+    .nav-links a {
+        white-space: nowrap;
+    }
+}
+
 h1 {
     font-size: clamp(2rem, 5vw, 3rem);
     line-height: 1.2;
